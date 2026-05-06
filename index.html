@@ -19,10 +19,8 @@
     <nav class="navbar" id="navbar">
         <div class="container">
             <a href="#" class="nav-logo">
-                <div class="nav-logo-icon">
-                    <i class="fa-solid fa-gem"></i>
-                </div>
-                <span class="nav-logo-text">Surya Silver</span>
+                <img src="images/logo.png" alt="Surya Silver Logo" class="brand-logo">
+                <span class="nav-logo-text">SURYA SILVER</span>
             </a>
             
             <div class="nav-links" id="nav-links">
@@ -33,9 +31,10 @@
                 <a href="#contact">Visit Us</a>
             </div>
             
-            <a href="https://wa.me/919392757488" target="_blank" class="nav-cta">
-                <i class="fa-brands fa-whatsapp"></i> Chat With Us
-            </a>
+            <button class="nav-cart-btn" id="openCartBtn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="nav-cart-badge" id="cartBadge">0</span>
+            </button>
             
             <div class="menu-toggle" id="menu-toggle">
                 <span></span>
@@ -174,9 +173,9 @@
                         <p class="product-desc">Exquisitely detailed silver Lord Ganesha idol, perfect for home mandir or gifting.</p>
                         <div class="product-footer">
                             <span class="product-price">₹12,500</span>
-                            <a href="https://wa.me/919392757488?text=Hello%20Surya%20Silver,%20I'm%20interested%20in%20ordering%20the%20'92.5%20Silver%20Ganesha'%20idol." class="whatsapp-btn" target="_blank">
-                                <i class="fa-brands fa-whatsapp"></i> Order
-                            </a>
+                            <button class="add-to-cart-btn whatsapp-btn" data-id="1" data-name="92.5 Silver Ganesha" data-price="12500" data-image="images/product-ganesha.png">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -192,9 +191,9 @@
                         <p class="product-desc">Beautiful traditional design silver necklace with matching jhumkas.</p>
                         <div class="product-footer">
                             <span class="product-price">₹8,200</span>
-                            <a href="https://wa.me/919392757488?text=Hello%20Surya%20Silver,%20I'm%20interested%20in%20ordering%20the%20'Traditional%20Silver%20Necklace%20Set'." class="whatsapp-btn" target="_blank">
-                                <i class="fa-brands fa-whatsapp"></i> Order
-                            </a>
+                            <button class="add-to-cart-btn whatsapp-btn" data-id="2" data-name="Traditional Silver Necklace Set" data-price="8200" data-image="images/product-necklace.png">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -211,9 +210,9 @@
                         <p class="product-desc">Stunning 3-dimensional idol of Lord Krishna with highly intricate carvings.</p>
                         <div class="product-footer">
                             <span class="product-price">₹18,000</span>
-                            <a href="https://wa.me/919392757488?text=Hello%20Surya%20Silver,%20I'm%20interested%20in%20ordering%20the%20'3D%20Silver%20Krishna'%20idol." class="whatsapp-btn" target="_blank">
-                                <i class="fa-brands fa-whatsapp"></i> Order
-                            </a>
+                            <button class="add-to-cart-btn whatsapp-btn" data-id="3" data-name="3D Silver Krishna" data-price="18000" data-image="images/product-3d-krishna.png">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -229,9 +228,9 @@
                         <p class="product-desc">Set of 4 sterling silver bangles with traditional Indian motifs and fine detailing.</p>
                         <div class="product-footer">
                             <span class="product-price">₹15,400</span>
-                            <a href="https://wa.me/919392757488?text=Hello%20Surya%20Silver,%20I'm%20interested%20in%20ordering%20the%20'Filigree%20Silver%20Bangles%20Set'." class="whatsapp-btn" target="_blank">
-                                <i class="fa-brands fa-whatsapp"></i> Order
-                            </a>
+                            <button class="add-to-cart-btn whatsapp-btn" data-id="4" data-name="Filigree Silver Bangles Set" data-price="15400" data-image="images/product-bangles.png">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -247,9 +246,9 @@
                         <p class="product-desc">Elegant silver idol of Goddess Lakshmi, symbolizing wealth and prosperity.</p>
                         <div class="product-footer">
                             <span class="product-price">₹11,800</span>
-                            <a href="https://wa.me/919392757488?text=Hello%20Surya%20Silver,%20I'm%20interested%20in%20ordering%20the%20'92.5%20Silver%20Goddess%20Lakshmi'%20idol." class="whatsapp-btn" target="_blank">
-                                <i class="fa-brands fa-whatsapp"></i> Order
-                            </a>
+                            <button class="add-to-cart-btn whatsapp-btn" data-id="5" data-name="92.5 Silver Goddess Lakshmi" data-price="11800" data-image="images/product-lakshmi.png">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -265,9 +264,9 @@
                         <p class="product-desc">Delicate 92.5 silver anklets featuring tiny bells and intricate chain work.</p>
                         <div class="product-footer">
                             <span class="product-price">₹4,500</span>
-                            <a href="https://wa.me/919392757488?text=Hello%20Surya%20Silver,%20I'm%20interested%20in%20ordering%20the%20'Traditional%20Silver%20Payal'." class="whatsapp-btn" target="_blank">
-                                <i class="fa-brands fa-whatsapp"></i> Order
-                            </a>
+                            <button class="add-to-cart-btn whatsapp-btn" data-id="6" data-name="Traditional Silver Payal" data-price="4500" data-image="images/product-anklet.png">
+                                <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -392,9 +391,7 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="#" class="nav-logo">
-                        <div class="nav-logo-icon">
-                            <i class="fa-solid fa-gem"></i>
-                        </div>
+                        <img src="images/logo.png" alt="Surya Silver Logo" class="brand-logo">
                         <span class="nav-logo-text">Surya Silver</span>
                     </a>
                     <p>Eluru's trusted destination for authentic 92.5 sterling silver jewelry and exquisitely crafted divine idols.</p>
@@ -449,6 +446,27 @@
     <button class="back-to-top" id="backToTop" aria-label="Back to Top">
         <i class="fa-solid fa-arrow-up"></i>
     </button>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <div class="cart-empty-msg">Your cart is empty</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalDisplay">₹0</span>
+            </div>
+            <button class="btn-checkout" id="checkoutBtn">
+                <i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp
+            </button>
+        </div>
+    </div>
 
     <!-- JavaScript -->
     <script src="main.js"></script>
